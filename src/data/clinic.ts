@@ -101,13 +101,13 @@ export const clinic = {
     },
   ],
 
-  /** Opening hours. `hours: null` shows "Call to confirm". Friday not confirmed yet. */
+  /** Opening hours. `hours: null` shows "Call to confirm". Friday closed (confirmed by clinic). */
   timings: [
     { day: "Monday", hours: "1:00 PM – 6:00 PM" },
     { day: "Tuesday", hours: "1:00 PM – 6:00 PM" },
     { day: "Wednesday", hours: "1:00 PM – 6:00 PM" },
     { day: "Thursday", hours: "1:00 PM – 6:00 PM" },
-    { day: "Friday", hours: null },
+    { day: "Friday", hours: "Closed" },
     { day: "Saturday", hours: "1:00 PM – 6:00 PM" },
     { day: "Sunday", hours: "1:00 PM – 6:00 PM" },
   ],
@@ -115,7 +115,7 @@ export const clinic = {
   faqs: [
     { question: "How do I book an appointment?", answer: "Tap any 'Book Appointment' button on this website or fill in the appointment form — WhatsApp will open with your message ready to send. You can also WhatsApp or call us directly on 0316 5523559. The clinic will confirm your time." },
     { question: "Where is the clinic located?", answer: "Skin Glow & Laser Center is in Mansehra. [PLACEHOLDER: Add the exact address here.] Use the directions button on our Contact page to open the location in Google Maps." },
-    { question: "What are the clinic opening hours?", answer: "1:00 PM – 6:00 PM. Please call to confirm Friday hours. The latest hours are always listed on our Contact page." },
+    { question: "What are the clinic opening hours?", answer: "1:00 PM – 6:00 PM, Saturday to Thursday. Friday is closed. The latest hours are always listed on our Contact page." },
     { question: "Can I walk in without an appointment?", answer: "Walk-in patients may be accommodated when slots are available, but patients with appointments are seen first. To avoid waiting, we recommend booking on WhatsApp before you visit." },
     { question: "How much does treatment cost?", answer: "Fees depend on the treatment and the area being treated. [PLACEHOLDER: Update with the clinic's price list / fee policy.] Message us on WhatsApp with the treatment you are interested in and we will guide you." },
     { question: "How many laser hair removal sessions will I need?", answer: "It varies with hair type, skin type and the area being treated. At your consultation, the clinic will assess your skin and explain a realistic session plan before you commit to anything." },

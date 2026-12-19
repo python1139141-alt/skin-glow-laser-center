@@ -62,7 +62,7 @@ export default function ContactPage() {
             <h2>Clinic Hours</h2>
             <TimingsTable />
             <p className="section-note">
-              Please call to confirm Friday hours.
+              Friday is closed; Saturday and Sunday are open.
             </p>
           </article>
         </div>
